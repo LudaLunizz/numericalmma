@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "numericalmma"
-version = "0.1.0"
+version = "0.1.1"
 description = "Clean-room Method of Moving Asymptotes (MMA) referee: one exact update step, dual subproblem solver"
 readme = "README.md"
 license = "MIT"
