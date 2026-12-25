@@ -4,6 +4,8 @@ Clean-room Python reference implementation of one update step of the Method of M
 (MMA, Svanberg 1987, in the form with artificial variables of his 2007 note). MIT licensed: free for
 anyone to use, also commercially.
 
+<img src="docs/demo.gif" width="860" alt="numericalmma sizing the five segments of a cantilever, with the moving asymptotes closing in">
+
 It is a *referee*: a second, independent implementation used to check the numbers of another MMA,
 the `mma.rs` module of the
 [Generative Design Engine plugin for SolidCraft](https://github.com/LudaLunizz/Generative-design-plugin-for-SolidCraft).
