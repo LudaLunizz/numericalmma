@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (2026-12-25)
+
+- The README now opens with a demo GIF of the solver. No change in the code.
+
 ## 0.1.1 (2026-12-22)
 
 - README copyright line; no change in the code.
